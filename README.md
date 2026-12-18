@@ -3,6 +3,7 @@
 Notes
 ===========================
 Project related todo list and known issues are written down in main cmakelists.
+* You might want to check out my modern Lancer Messenger: https://github.com/murtisoft/Lancer-Messenger
 
 Tips & Tricks
 ============================
