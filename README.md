@@ -1,12 +1,11 @@
+# LAN Messenger with voice and video calling
 ![Co-authored with Claude](https://img.shields.io/badge/Co--authored%20with-Claude-D97757?logo=anthropic&logoColor=white)
 
-Notes
-===========================
+## Notes
 Project related todo list and known issues are written down in main cmakelists.
 * You might want to check out my modern Lancer Messenger: https://github.com/murtisoft/Lancer-Messenger
 
-Tips & Tricks
-============================
+## Tips & Tricks
 * Wrap UNC paths within quotes if they include spaces: "//SambaShare/Folder/S p a c e.png"
 * Shift enter always adds a newline regardless of enter/ctrl+enter setting.
 * Writing --, __, == in chat will add a horizontal rule.
@@ -14,8 +13,7 @@ Tips & Tricks
 * You are not limited to smileys that the program presents you. You can use any unicode emoji.
 * If you need more remote desktop features, I kindly recommend rustdesk:  https://github.com/rustdesk/rustdesk
 
-Why LAN Messenger? (2026)
-============================
+## Why LAN Messenger? (2026)
 * No accounts, no logins.
 * Serverless. No need to keep a computer on, just to communicate.
 * Complete privacy. Your data stays within your network.
@@ -27,12 +25,10 @@ Why LAN Messenger? (2026)
 * Video chat/desktop sharing (VP8 720p 30fps 2000kbps, encrypted)
 * Multi platform (mainline linux & mac versions are compatible.)
 
-User interface
-============================
+## User interface
 ![UI](resources/UIShowcase.webp)
 
-How to compile LAN Messenger on Windows
-============================
+## How to compile LAN Messenger on Windows
 This project was compiled on Windows 11 with;
 
 * Qt Creator 18.0.1   (C:/Qt/)
